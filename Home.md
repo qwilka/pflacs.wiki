@@ -6,3 +6,6 @@ http://docs.xlwings.org/en/stable/other_office_apps.html#other-office-apps
 
 ### Python
 https://amir.rachum.com/blog/2017/07/28/python-entry-points/  Python Entry Points Explained  
+
+### HDF5  
+https://www.pythonforthelab.com/blog/how-to-use-hdf5-files-in-python/  
