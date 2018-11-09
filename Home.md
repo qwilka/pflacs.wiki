@@ -9,7 +9,7 @@ https://amir.rachum.com/blog/2017/07/28/python-entry-points/  Python Entry Point
 https://www.python.org/dev/peps/pep-3107/#use-cases  PEP 3107 -- Function Annotations  
 https://www.python.org/dev/peps/pep-0484/  PEP 484 -- Type Hints  "Note that this PEP still explicitly does NOT prevent other uses of annotations"  
 https://www.bnmetrics.com/blog/dynamic-import-in-python3  
-https://stackoverflow.com/questions/9763116/parse-a-tuple-from-a-string 
+https://stackoverflow.com/questions/9763116/parse-a-tuple-from-a-string  
 https://docs.python.org/dev/library/ast.html#ast.literal_eval  
 
 ### HDF5  
