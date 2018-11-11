@@ -12,5 +12,9 @@ https://www.bnmetrics.com/blog/dynamic-import-in-python3
 https://stackoverflow.com/questions/9763116/parse-a-tuple-from-a-string  
 https://docs.python.org/dev/library/ast.html#ast.literal_eval  
 
+### Pandas  
+https://stackoverflow.com/questions/49891200/generate-a-dataframe-from-list-with-different-length  
+
+
 ### HDF5  
 https://www.pythonforthelab.com/blog/how-to-use-hdf5-files-in-python/  
