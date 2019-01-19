@@ -12,6 +12,10 @@ https://www.bnmetrics.com/blog/dynamic-import-in-python3
 https://stackoverflow.com/questions/9763116/parse-a-tuple-from-a-string  
 https://docs.python.org/dev/library/ast.html#ast.literal_eval  
 
+dynamic Python
+===============
+https://blog.ionelmc.ro/2015/02/09/understanding-python-metaclasses/  
+
 ### Pandas  
 https://stackoverflow.com/questions/49891200/generate-a-dataframe-from-list-with-different-length  
 
