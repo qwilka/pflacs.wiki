@@ -19,6 +19,7 @@ https://blog.ionelmc.ro/2015/02/09/understanding-python-metaclasses/
 
 ### Pandas  
 https://stackoverflow.com/questions/49891200/generate-a-dataframe-from-list-with-different-length  
+https://github.com/kennethreitz/tablib   pandas-lite??  
 
 
 ### HDF5  
